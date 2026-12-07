@@ -9,7 +9,7 @@ document.querySelectorAll('form.form').forEach(function (form) {
     e.preventDefault();
     var ok = Array.prototype.every.call(form.querySelectorAll('input[required]'), function (el) { return el.value.trim() !== ''; });
     var err = form.querySelector('.form-error');
-    err.textContent = 'Remplissez votre nom, votre téléphone et votre courriel pour envoyer la demande.';
+    err.textContent = 'Remplissez votre prénom, votre nom, votre téléphone et votre courriel pour envoyer la demande.';
     err.hidden = ok;
     if (!ok) return;
     var btn = form.querySelector('button[type="submit"]');
